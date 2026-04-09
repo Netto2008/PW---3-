@@ -8,7 +8,7 @@ export function ListaVazia() {
             border: '2px dashed #ccc'
         }}>
             <h2 style={{ color: '#666', fontSize: '24px', marginBottom: '10px' }}>
-                📭 Nenhum Veículo Encontrado
+                Nenhum Veículo Encontrado
             </h2>
             <p style={{ color: '#999', fontSize: '16px' }}>
                 Desculpe, não há veículos disponíveis no momento.
