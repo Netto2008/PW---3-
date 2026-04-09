@@ -1,0 +1,16 @@
+{
+  "anunciantes": [
+    { "id": 1, "email": "joao@email.com", "senha": "123456", "nome": "João Silva", "contato": "11999999999" }
+  ],
+  "fabricantes": [
+    { "id": 1, "nome": "Toyota", "logo": "toyota.png" }
+  ],
+  "categorias": [
+    { "id": 1, "nome": "SUV", "icone": "suv.png" }
+  ],
+  "veiculos": [],
+  "veiculo_categorias": [],
+  "admins": [
+    { "email": "admin@email.com", "senha": "admin123" }
+  ]
+}

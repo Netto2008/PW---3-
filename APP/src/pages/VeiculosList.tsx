@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { getVeiculos } from "../services/VeiculoService";
 import type { Veiculo } from "../types/veiculo";
+import { VeiculoCard } from "../components/veiculoCard";
+import { ListaVazia } from "../components/ListaVazia";
 
 export function VeiculosList() {
   const [veiculos, setVeiculos] = useState<Veiculo[]>([]);
@@ -13,13 +15,13 @@ export function VeiculosList() {
     <div>
       <h1>Lista de Veículos</h1>
 
-      {veiculos.map((veiculo) => (
-        <div key={veiculo.id}>
-          <h2>{veiculo.modelo}</h2>
-          <p>{veiculo.descricao}</p>
-          <strong>R$ {veiculo.valor}</strong>
-        </div>
-      ))}
+      {veiculos.length === 0 ? (
+        <ListaVazia />
+      ) : (
+        veiculos.map((veiculo) => (
+          <VeiculoCard key={veiculo.id} veiculo={veiculo} />
+        ))
+      )}
     </div>
   );
 }
