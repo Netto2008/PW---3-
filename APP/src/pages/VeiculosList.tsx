@@ -9,7 +9,11 @@ export function VeiculosList() {
   const [viewMode, setViewMode] = useState<"table" | "grid">("table");
 
   useEffect(() => {
-    getVeiculos().then(setVeiculos);
+    getVeiculos()
+      .then(setVeiculos)
+      .catch((error) => {
+        console.error("Erro ao buscar veículos:", error);
+      });
   }, []);
 
   const filteredVeiculos = useMemo(() => {
@@ -257,9 +261,9 @@ export function VeiculosList() {
         }
 
         .thumb {
-          width: 96px;
-          height: 60px;
-          border-radius: 4px;
+          width: 140px;
+          height: 84px;
+          border-radius: 6px;
           background: var(--gray);
           border: 1px solid var(--border);
           overflow: hidden;
@@ -320,7 +324,7 @@ export function VeiculosList() {
         .grid-wrap {
           padding: 2rem 4rem 4rem;
           display: grid;
-          grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+          grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
           gap: 1px;
           background: var(--border);
           border-top: 1px solid var(--border);
@@ -359,14 +363,13 @@ export function VeiculosList() {
         }
 
         .card-imgs {
-          display: grid;
-          grid-template-columns: 1fr 1fr;
-          gap: 6px;
+          display: block;
         }
 
         .card-img {
-          aspect-ratio: 4/3;
-          border-radius: 3px;
+          width: 100%;
+          height: 240px;
+          border-radius: 6px;
           background: var(--gray);
           border: 1px solid var(--border);
           overflow: hidden;
@@ -436,8 +439,8 @@ export function VeiculosList() {
             padding-right: 1.5rem;
           }
           .thumb {
-            width: 72px;
-            height: 46px;
+            width: 110px;
+            height: 66px;
           }
         }
       `}</style>
@@ -502,8 +505,7 @@ export function VeiculosList() {
             <tr>
               <th>#</th>
               <th>Modelo</th>
-              <th>Imagem 1</th>
-              <th>Imagem 2</th>
+              <th>Imagem</th>
             </tr>
           </thead>
           <tbody>
@@ -518,11 +520,6 @@ export function VeiculosList() {
                 <td>
                   <div className="img-cell">
                     {makeThumb(veiculo.fotos?.[0] || '', 'thumb')}
-                  </div>
-                </td>
-                <td>
-                  <div className="img-cell">
-                    {makeThumb(veiculo.fotos?.[1] || '', 'thumb')}
                   </div>
                 </td>
               </tr>
@@ -543,7 +540,6 @@ export function VeiculosList() {
             </div>
             <div className="card-imgs">
               {makeThumb(veiculo.fotos?.[0] || '', 'card-img')}
-              {makeThumb(veiculo.fotos?.[1] || '', 'card-img')}
             </div>
           </div>
         ))}

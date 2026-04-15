@@ -36,26 +36,186 @@
     { "id": 10, "nome": "Luxo", "icone": "luxo.png" }
   ],
   "veiculos": [
-    { "id": 1, "Anunciantes_id": 1, "Fabricantes_id": 1, "modelo": "Corolla", "descricao": "Carro confortável e econômico", "valor": 85000, "ano": 2020, "ano_modelo": 2021, "fotos": ["/images/veiculos/corolla-1.jpg", "/images/veiculos/corolla-2.jpg"] },
-    { "id": 2, "Anunciantes_id": 2, "Fabricantes_id": 2, "modelo": "Civic", "descricao": "Sedan esportivo e confiável", "valor": 95000, "ano": 2019, "ano_modelo": 2020, "fotos": ["/images/veiculos/civic-1.jpg", "/images/veiculos/civic-2.jpg"] },
-    { "id": 3, "Anunciantes_id": 1, "Fabricantes_id": 3, "modelo": "EcoSport", "descricao": "SUV compacto ideal para cidade", "valor": 70000, "ano": 2018, "ano_modelo": 2019, "fotos": ["/images/veiculos/ecosport-1.jpg", "/images/veiculos/ecosport-2.jpg"] },
-    { "id": 4, "Anunciantes_id": 3, "Fabricantes_id": 4, "modelo": "Onix", "descricao": "Hatchback moderno e eficiente", "valor": 60000, "ano": 2021, "ano_modelo": 2022, "fotos": ["/images/veiculos/onix-1.jpg", "/images/veiculos/onix-2.jpg"] },
-    { "id": 5, "Anunciantes_id": 4, "Fabricantes_id": 5, "modelo": "Golf", "descricao": "Sedan premium com tecnologia avançada", "valor": 120000, "ano": 2022, "ano_modelo": 2023, "fotos": ["/images/veiculos/golf-1.jpg", "/images/veiculos/golf-2.jpg"] },
-    { "id": 6, "Anunciantes_id": 5, "Fabricantes_id": 6, "modelo": "X3", "descricao": "SUV luxuoso e potente", "valor": 250000, "ano": 2020, "ano_modelo": 2021, "fotos": ["/images/veiculos/x3-1.jpg", "/images/veiculos/x3-2.jpg"] },
-    { "id": 7, "Anunciantes_id": 6, "Fabricantes_id": 7, "modelo": "Classe C", "descricao": "Sedan executivo confortável", "valor": 180000, "ano": 2019, "ano_modelo": 2020, "fotos": ["/images/veiculos/classe-c-1.jpg", "/images/veiculos/classe-c-2.jpg"] },
-    { "id": 8, "Anunciantes_id": 7, "Fabricantes_id": 8, "modelo": "A3", "descricao": "Hatchback esportivo e elegante", "valor": 150000, "ano": 2021, "ano_modelo": 2022, "fotos": ["/images/veiculos/a3-1.jpg", "/images/veiculos/a3-2.jpg"] },
-    { "id": 9, "Anunciantes_id": 8, "Fabricantes_id": 9, "modelo": "Sentra", "descricao": "Sedan confiável para o dia a dia", "valor": 75000, "ano": 2018, "ano_modelo": 2019, "fotos": ["/images/veiculos/sentra-1.jpg", "/images/veiculos/sentra-2.jpg"] },
-    { "id": 10, "Anunciantes_id": 9, "Fabricantes_id": 10, "modelo": "HB20", "descricao": "Hatch compacto e econômico", "valor": 55000, "ano": 2020, "ano_modelo": 2021, "fotos": ["/images/veiculos/hb20-1.jpg", "/images/veiculos/hb20-2.jpg"] },
-    { "id": 11, "Anunciantes_id": 10, "Fabricantes_id": 1, "modelo": "Hilux", "descricao": "Pickup robusta para trabalho", "valor": 140000, "ano": 2019, "ano_modelo": 2020, "fotos": ["/images/veiculos/hilux-1.jpg", "/images/veiculos/hilux-2.jpg"] },
-    { "id": 12, "Anunciantes_id": 1, "Fabricantes_id": 2, "modelo": "HR-V", "descricao": "SUV versátil e espaçoso", "valor": 110000, "ano": 2021, "ano_modelo": 2022, "fotos": ["/images/veiculos/hrv-1.jpg", "/images/veiculos/hrv-2.jpg"] },
-    { "id": 13, "Anunciantes_id": 2, "Fabricantes_id": 3, "modelo": "Ranger", "descricao": "Pickup potente e durável", "valor": 160000, "ano": 2020, "ano_modelo": 2021, "fotos": ["/images/veiculos/ranger-1.jpg", "/images/veiculos/ranger-2.jpg"] },
-    { "id": 14, "Anunciantes_id": 3, "Fabricantes_id": 4, "modelo": "S10", "descricao": "Pickup versátil para aventuras", "valor": 130000, "ano": 2019, "ano_modelo": 2020, "fotos": ["/images/veiculos/s10-1.jpg", "/images/veiculos/s10-2.jpg"] },
-    { "id": 15, "Anunciantes_id": 4, "Fabricantes_id": 5, "modelo": "Tiguan", "descricao": "SUV familiar e confortável", "valor": 140000, "ano": 2021, "ano_modelo": 2022, "fotos": ["/images/veiculos/tiguan-1.jpg", "/images/veiculos/tiguan-2.jpg"] },
-    { "id": 16, "Anunciantes_id": 5, "Fabricantes_id": 6, "modelo": "Serie 3", "descricao": "Sedan esportivo de luxo", "valor": 220000, "ano": 2020, "ano_modelo": 2021, "fotos": ["/images/veiculos/serie3-1.jpg", "/images/veiculos/serie3-2.jpg"] },
-    { "id": 17, "Anunciantes_id": 6, "Fabricantes_id": 7, "modelo": "GLC", "descricao": "SUV premium com tecnologia", "valor": 280000, "ano": 2022, "ano_modelo": 2023, "fotos": ["/images/veiculos/glc-1.jpg", "/images/veiculos/glc-2.jpg"] },
-    { "id": 18, "Anunciantes_id": 7, "Fabricantes_id": 8, "modelo": "Q5", "descricao": "SUV elegante e sofisticado", "valor": 200000, "ano": 2019, "ano_modelo": 2020, "fotos": ["/images/veiculos/q5-1.jpg", "/images/veiculos/q5-2.jpg"] },
-    { "id": 19, "Anunciantes_id": 8, "Fabricantes_id": 9, "modelo": "Kicks", "descricao": "SUV urbano e moderno", "valor": 90000, "ano": 2021, "ano_modelo": 2022, "fotos": ["/images/veiculos/kicks-1.jpg", "/images/veiculos/kicks-2.jpg"] },
-    { "id": 20, "Anunciantes_id": 9, "Fabricantes_id": 10, "modelo": "Creta", "descricao": "SUV espaçoso e econômico", "valor": 100000, "ano": 2020, "ano_modelo": 2021, "fotos": ["/images/veiculos/creta-1.jpg", "/images/veiculos/creta-2.jpg"] }
+    {
+      "id": 1, "Anunciantes_id": 1, "Fabricantes_id": 1,
+      "modelo": "Corolla", "descricao": "Carro confortável e econômico",
+      "valor": 85000, "ano": 2020, "ano_modelo": 2021,
+      "fotos": [
+        "https://grandbrasil.com.br/wp-content/uploads/2019/09/GLiPng-300x162.png",
+        "https://grandbrasil.com.br/wp-content/uploads/2019/09/GLiPng-300x162.png"
+      ]
+    },
+    {
+      "id": 2, "Anunciantes_id": 2, "Fabricantes_id": 2,
+      "modelo": "Civic", "descricao": "Sedan esportivo e confiável",
+      "valor": 95000, "ano": 2019, "ano_modelo": 2020,
+      "fotos": [
+        "https://production.autoforce.com/uploads/version/profile_image/9521/model_main_webp_comprar-racing-blue-pearl_72d17f53d6.png.webp",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/2022_Honda_Civic_Sport%2C_rear_8.6.22.jpg/1280px-2022_Honda_Civic_Sport%2C_rear_8.6.22.jpg"
+      ]
+    },
+    {
+      "id": 3, "Anunciantes_id": 1, "Fabricantes_id": 3,
+      "modelo": "EcoSport", "descricao": "SUV compacto ideal para cidade",
+      "valor": 70000, "ano": 2018, "ano_modelo": 2019,
+      "fotos": [
+        "https://www.webmotors.com.br/imagens/prod/347509/FORD_ECOSPORT_2.0_DIRECT_FLEX_STORM_4WD_AUTOMATICO_34750910043044261.webp",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/2018_Ford_EcoSport_Titanium_automatic%2C_rear_8.24.19.jpg/1280px-2018_Ford_EcoSport_Titanium_automatic%2C_rear_8.24.19.jpg"
+      ]
+    },
+    {
+      "id": 4, "Anunciantes_id": 3, "Fabricantes_id": 4,
+      "modelo": "Onix", "descricao": "Hatchback moderno e eficiente",
+      "valor": 60000, "ano": 2021, "ano_modelo": 2022,
+      "fotos": [
+        "https://production.autoforce.com/uploads/version/profile_image/10855/comprar-lt-1-0-turbo-pacote-rgk_147096a4d9.png",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Chevrolet_Onix_2020_facelift_%28rear%29.jpg/1280px-Chevrolet_Onix_2020_facelift_%28rear%29.jpg"
+      ]
+    },
+    {
+      "id": 5, "Anunciantes_id": 4, "Fabricantes_id": 5,
+      "modelo": "Golf", "descricao": "Sedan premium com tecnologia avançada",
+      "valor": 120000, "ano": 2022, "ano_modelo": 2023,
+      "fotos": [
+        "https://dealersites-content.s3.us-east-1.amazonaws.com/dealersites/vehicles/versions/volkswagen/foto890_44849.webp",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/VW_Golf_VIII_rear_20200829.jpg/1280px-VW_Golf_VIII_rear_20200829.jpg"
+      ]
+    },
+    {
+      "id": 6, "Anunciantes_id": 5, "Fabricantes_id": 6,
+      "modelo": "X3", "descricao": "SUV luxuoso e potente",
+      "valor": 250000, "ano": 2020, "ano_modelo": 2021,
+      "fotos": [
+        "https://production.autoforce.com/uploads/version/profile_image/5270/comprar-xdrive30e_bd3ce80332.png",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/2022_BMW_X3_xDrive30i%2C_rear_7.3.22.jpg/1280px-2022_BMW_X3_xDrive30i%2C_rear_7.3.22.jpg"
+      ]
+    },
+    {
+      "id": 7, "Anunciantes_id": 6, "Fabricantes_id": 7,
+      "modelo": "Classe C", "descricao": "Sedan executivo confortável",
+      "valor": 180000, "ano": 2019, "ano_modelo": 2020,
+      "fotos": [
+        "https://www.webmotors.com.br/imagens/prod/348902/MERCEDESBENZ_C_200_1.5_EQ_BOOST_HIBRIDO_AMG_LINE_9GTRONIC_34890215512416761.webp",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/2022_Mercedes-Benz_C300_4Matic_sedan%2C_rear_7.7.22.jpg/1280px-2022_Mercedes-Benz_C300_4Matic_sedan%2C_rear_7.7.22.jpg"
+      ]
+    },
+    {
+      "id": 8, "Anunciantes_id": 7, "Fabricantes_id": 8,
+      "modelo": "A3", "descricao": "Hatchback esportivo e elegante",
+      "valor": 150000, "ano": 2021, "ano_modelo": 2022,
+      "fotos": [
+        "https://www.webmotors.com.br/imagens/prod/349117/AUDI_A3_2.0_40_TFSI_MHEV_SEDAN_S_LINE_STRONIC_34911715261718040.webp?s=fill&w=170&h=125&t=true",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Audi_A3_Sportback_8Y_rear.jpg/1280px-Audi_A3_Sportback_8Y_rear.jpg"
+      ]
+    },
+    {
+      "id": 9, "Anunciantes_id": 8, "Fabricantes_id": 9,
+      "modelo": "Sentra", "descricao": "Sedan confiável para o dia a dia",
+      "valor": 75000, "ano": 2018, "ano_modelo": 2019,
+      "fotos": [
+        "https://www.autoorientenissan.com.br/wp-content/uploads/2021/10/58018-Cor-Preto-550x325-1.png",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/2020_Nissan_Sentra_SR%2C_rear_12.27.19.jpg/1280px-2020_Nissan_Sentra_SR%2C_rear_12.27.19.jpg"
+      ]
+    },
+    {
+      "id": 10, "Anunciantes_id": 9, "Fabricantes_id": 10,
+      "modelo": "HB20", "descricao": "Hatch compacto e econômico",
+      "valor": 55000, "ano": 2020, "ano_modelo": 2021,
+      "fotos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Hyundai_HB20_2020_facelift_%28front%29.jpg/1280px-Hyundai_HB20_2020_facelift_%28front%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Hyundai_HB20_2020_facelift_%28rear%29.jpg/1280px-Hyundai_HB20_2020_facelift_%28rear%29.jpg"
+      ]
+    },
+    {
+      "id": 11, "Anunciantes_id": 10, "Fabricantes_id": 1,
+      "modelo": "Hilux", "descricao": "Pickup robusta para trabalho",
+      "valor": 140000, "ano": 2019, "ano_modelo": 2020,
+      "fotos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/2021_Toyota_Hilux_SR5_%28facelift%2C_silver%29%2C_front_8.15.21.jpg/1280px-2021_Toyota_Hilux_SR5_%28facelift%2C_silver%29%2C_front_8.15.21.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/2021_Toyota_Hilux_SR5_%28facelift%2C_silver%29%2C_rear_8.15.21.jpg/1280px-2021_Toyota_Hilux_SR5_%28facelift%2C_silver%29%2C_rear_8.15.21.jpg"
+      ]
+    },
+    {
+      "id": 12, "Anunciantes_id": 1, "Fabricantes_id": 2,
+      "modelo": "HR-V", "descricao": "SUV versátil e espaçoso",
+      "valor": 110000, "ano": 2021, "ano_modelo": 2022,
+      "fotos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/2023_Honda_HR-V_EX-L%2C_front_6.18.22.jpg/1280px-2023_Honda_HR-V_EX-L%2C_front_6.18.22.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/2023_Honda_HR-V_EX-L%2C_rear_6.18.22.jpg/1280px-2023_Honda_HR-V_EX-L%2C_rear_6.18.22.jpg"
+      ]
+    },
+    {
+      "id": 13, "Anunciantes_id": 2, "Fabricantes_id": 3,
+      "modelo": "Ranger", "descricao": "Pickup potente e durável",
+      "valor": 160000, "ano": 2020, "ano_modelo": 2021,
+      "fotos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/2019_Ford_Ranger_Wildtrak%2C_front_10.6.19.jpg/1280px-2019_Ford_Ranger_Wildtrak%2C_front_10.6.19.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/2019_Ford_Ranger_Wildtrak%2C_rear_10.6.19.jpg/1280px-2019_Ford_Ranger_Wildtrak%2C_rear_10.6.19.jpg"
+      ]
+    },
+    {
+      "id": 14, "Anunciantes_id": 3, "Fabricantes_id": 4,
+      "modelo": "S10", "descricao": "Pickup versátil para aventuras",
+      "valor": 130000, "ano": 2019, "ano_modelo": 2020,
+      "fotos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Chevrolet_S10_High_Country_2020_%28front%29.jpg/1280px-Chevrolet_S10_High_Country_2020_%28front%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Chevrolet_S10_High_Country_2020_%28rear%29.jpg/1280px-Chevrolet_S10_High_Country_2020_%28rear%29.jpg"
+      ]
+    },
+    {
+      "id": 15, "Anunciantes_id": 4, "Fabricantes_id": 5,
+      "modelo": "Tiguan", "descricao": "SUV familiar e confortável",
+      "valor": 140000, "ano": 2021, "ano_modelo": 2022,
+      "fotos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/VW_Tiguan_II_facelift_front_20200307.jpg/1280px-VW_Tiguan_II_facelift_front_20200307.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/VW_Tiguan_II_facelift_rear_20200307.jpg/1280px-VW_Tiguan_II_facelift_rear_20200307.jpg"
+      ]
+    },
+    {
+      "id": 16, "Anunciantes_id": 5, "Fabricantes_id": 6,
+      "modelo": "Serie 3", "descricao": "Sedan esportivo de luxo",
+      "valor": 220000, "ano": 2020, "ano_modelo": 2021,
+      "fotos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/fifty/2020_BMW_330i_%28G20%2C_facelift%29%2C_front_8.11.22.jpg/1280px-2020_BMW_330i_%28G20%2C_facelift%29%2C_front_8.11.22.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/2020_BMW_330i_%28G20%2C_facelift%29%2C_rear_8.11.22.jpg/1280px-2020_BMW_330i_%28G20%2C_facelift%29%2C_rear_8.11.22.jpg"
+      ]
+    },
+    {
+      "id": 17, "Anunciantes_id": 6, "Fabricantes_id": 7,
+      "modelo": "GLC", "descricao": "SUV premium com tecnologia",
+      "valor": 280000, "ano": 2022, "ano_modelo": 2023,
+      "fotos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/2023_Mercedes-Benz_GLC_300_4Matic%2C_front_7.7.22.jpg/1280px-2023_Mercedes-Benz_GLC_300_4Matic%2C_front_7.7.22.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2023_Mercedes-Benz_GLC_300_4Matic%2C_rear_7.7.22.jpg/1280px-2023_Mercedes-Benz_GLC_300_4Matic%2C_rear_7.7.22.jpg"
+      ]
+    },
+    {
+      "id": 18, "Anunciantes_id": 7, "Fabricantes_id": 8,
+      "modelo": "Q5", "descricao": "SUV elegante e sofisticado",
+      "valor": 200000, "ano": 2019, "ano_modelo": 2020,
+      "fotos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/2021_Audi_Q5_Premium_Plus%2C_front_8.27.21.jpg/1280px-2021_Audi_Q5_Premium_Plus%2C_front_8.27.21.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/2021_Audi_Q5_Premium_Plus%2C_rear_8.27.21.jpg/1280px-2021_Audi_Q5_Premium_Plus%2C_rear_8.27.21.jpg"
+      ]
+    },
+    {
+      "id": 19, "Anunciantes_id": 8, "Fabricantes_id": 9,
+      "modelo": "Kicks", "descricao": "SUV urbano e moderno",
+      "valor": 90000, "ano": 2021, "ano_modelo": 2022,
+      "fotos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/2021_Nissan_Kicks_SR%2C_front_8.8.21.jpg/1280px-2021_Nissan_Kicks_SR%2C_front_8.8.21.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/2021_Nissan_Kicks_SR%2C_rear_8.8.21.jpg/1280px-2021_Nissan_Kicks_SR%2C_rear_8.8.21.jpg"
+      ]
+    },
+    {
+      "id": 20, "Anunciantes_id": 9, "Fabricantes_id": 10,
+      "modelo": "Creta", "descricao": "SUV espaçoso e econômico",
+      "valor": 100000, "ano": 2020, "ano_modelo": 2021,
+      "fotos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Hyundai_Creta_2022_facelift_%28front%29.jpg/1280px-Hyundai_Creta_2022_facelift_%28front%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Hyundai_Creta_2022_facelift_%28rear%29.jpg/1280px-Hyundai_Creta_2022_facelift_%28rear%29.jpg"
+      ]
+    }
   ],
   "veiculo_categorias": [
     { "Veiculos_id": 1, "Categorias_id": 2 },

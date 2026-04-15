@@ -1,5 +1,5 @@
 export interface Veiculo {
-  id: number;
+  id: string | number;
   Anunciantes_id: number;
   Fabricantes_id: number;
   modelo: string;
